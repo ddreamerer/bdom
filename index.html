@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BACKROOMS ESCAPE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Black+Ops+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.172.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+
+      <div id="hud" class="hidden">
+        <div class="hud-top">
+          <div class="stat">
+            <span class="label">HP</span>
+            <div class="bar"><div id="hp-bar"></div></div>
+            <span id="hp-text">100</span>
+          </div>
+          <div class="objective" id="objective">НАЙДИ ВЫХОД</div>
+          <div class="stat ammo-stat">
+            <span class="label">AMMO</span>
+            <span id="ammo-text">—</span>
+          </div>
+        </div>
+        <div id="crosshair">+</div>
+        <div id="damage-vignette"></div>
+        <div id="pickup-toast"></div>
+        <div id="weapon-name">БЕЗ ОРУЖИЯ</div>
+      </div>
+
+      <div id="overlay">
+        <div class="panel">
+          <p class="brand">BACKROOMS ESCAPE</p>
+          <h1 id="title">ТЫ ЗАСТРЯЛ</h1>
+          <p id="subtitle">
+            Жёлтые коридоры. Гудящий свет. Что-то бродит вдалеке.
+            Найди дробовик, пробей путь и сбеги.
+          </p>
+          <ul class="controls">
+            <li><kbd>WASD</kbd> движение</li>
+            <li><kbd>МЫШЬ</kbd> поворот влево/вправо</li>
+            <li><kbd>ЛКМ</kbd> стрельба / удар</li>
+            <li><kbd>SHIFT</kbd> бег</li>
+            <li><kbd>E</kbd> выход (у зелёной двери)</li>
+          </ul>
+          <button id="start-btn">ВОЙТИ В BACKROOMS</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
